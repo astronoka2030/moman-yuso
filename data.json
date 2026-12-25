@@ -1,7 +1,7 @@
 [
   {
     "level": 1,
-    "power": "10.95億",
+    "power": "12.69億",
     "troop": "槍",
     "dragonArmor": 1,
     "shards": 2,
@@ -13,7 +13,7 @@
   },
   {
     "level": 2,
-    "power": "13.03億",
+    "power": "15.09億",
     "troop": "弓",
     "dragonArmor": 1,
     "shards": 2,
@@ -25,7 +25,7 @@
   },
   {
     "level": 3,
-    "power": "16.9億",
+    "power": "19.57億",
     "troop": "盾",
     "dragonArmor": 1,
     "shards": 2,
@@ -37,7 +37,7 @@
   },
   {
     "level": 4,
-    "power": "22.18億",
+    "power": "25.64億",
     "troop": "騎",
     "dragonArmor": 1,
     "shards": 2,
@@ -49,7 +49,7 @@
   },
   {
     "level": 5,
-    "power": "24.55億",
+    "power": "28.31億",
     "troop": "槍",
     "dragonArmor": 1,
     "shards": 2,
@@ -61,7 +61,7 @@
   },
   {
     "level": 6,
-    "power": "31.67億",
+    "power": "36.53億",
     "troop": "弓",
     "dragonArmor": 1,
     "shards": 2,
@@ -73,7 +73,7 @@
   },
   {
     "level": 7,
-    "power": "40.61億",
+    "power": "46.72億",
     "troop": "盾",
     "dragonArmor": 2,
     "shards": 3,
@@ -85,7 +85,7 @@
   },
   {
     "level": 8,
-    "power": "44.26億",
+    "power": "50.92億",
     "troop": "騎",
     "dragonArmor": 2,
     "shards": 3,
@@ -97,7 +97,7 @@
   },
   {
     "level": 9,
-    "power": "46.89億",
+    "power": "53.84億",
     "troop": "槍",
     "dragonArmor": 2,
     "shards": 3,
@@ -109,7 +109,7 @@
   },
   {
     "level": 10,
-    "power": "49.9億",
+    "power": "57.15億",
     "troop": "弓",
     "dragonArmor": 2,
     "shards": 3,
@@ -121,7 +121,7 @@
   },
   {
     "level": 11,
-    "power": "53.76億",
+    "power": "61.58億",
     "troop": "盾",
     "dragonArmor": 2,
     "shards": 3,
@@ -133,7 +133,7 @@
   },
   {
     "level": 12,
-    "power": "54.64億",
+    "power": "62.53億",
     "troop": "騎",
     "dragonArmor": 2,
     "shards": 3,
@@ -145,7 +145,7 @@
   },
   {
     "level": 13,
-    "power": "56.61億",
+    "power": "64.78億",
     "troop": "槍",
     "dragonArmor": 2,
     "shards": 3,
@@ -157,7 +157,7 @@
   },
   {
     "level": 14,
-    "power": "66.77億",
+    "power": "76.18億",
     "troop": "弓",
     "dragonArmor": 2,
     "shards": 3,
@@ -169,7 +169,7 @@
   },
   {
     "level": 15,
-    "power": "73.27億",
+    "power": "83.59億",
     "troop": "盾",
     "dragonArmor": 2,
     "shards": 4,
@@ -181,7 +181,7 @@
   },
   {
     "level": 16,
-    "power": "82.23億",
+    "power": "88.98億",
     "troop": "騎",
     "dragonArmor": 2,
     "shards": 4,
@@ -193,7 +193,7 @@
   },
   {
     "level": 17,
-    "power": "90.35億",
+    "power": "97.77億",
     "troop": "槍",
     "dragonArmor": 2,
     "shards": 4,
@@ -205,7 +205,7 @@
   },
   {
     "level": 18,
-    "power": "96.34億",
+    "power": "104.03億",
     "troop": "弓",
     "dragonArmor": 2,
     "shards": 4,
@@ -217,7 +217,7 @@
   },
   {
     "level": 19,
-    "power": "111.71億",
+    "power": "120.63億",
     "troop": "盾",
     "dragonArmor": 2,
     "shards": 4,
@@ -229,7 +229,7 @@
   },
   {
     "level": 20,
-    "power": "114.2億",
+    "power": "123.03億",
     "troop": "騎",
     "dragonArmor": 3,
     "shards": 4,
@@ -241,7 +241,7 @@
   },
   {
     "level": 21,
-    "power": "119.77億",
+    "power": "129.02億",
     "troop": "槍",
     "dragonArmor": 3,
     "shards": 4,
@@ -253,7 +253,7 @@
   },
   {
     "level": 22,
-    "power": "123.08億",
+    "power": "138.62億",
     "troop": "弓",
     "dragonArmor": 3,
     "shards": 4,
@@ -265,7 +265,7 @@
   },
   {
     "level": 23,
-    "power": "147.3億",
+    "power": "165.9億",
     "troop": "盾",
     "dragonArmor": 3,
     "shards": 5,
@@ -277,7 +277,7 @@
   },
   {
     "level": 24,
-    "power": "156.72億",
+    "power": "175.02億",
     "troop": "騎",
     "dragonArmor": 3,
     "shards": 5,
@@ -289,7 +289,7 @@
   },
   {
     "level": 25,
-    "power": "186.23億",
+    "power": "207.97億",
     "troop": "槍",
     "dragonArmor": 3,
     "shards": 5,
@@ -301,7 +301,7 @@
   },
   {
     "level": 26,
-    "power": "201.5億",
+    "power": "223.48億",
     "troop": "弓",
     "dragonArmor": 3,
     "shards": 5,
@@ -313,7 +313,7 @@
   },
   {
     "level": 27,
-    "power": "235.94億",
+    "power": "261.68億",
     "troop": "盾",
     "dragonArmor": 3,
     "shards": 5,
@@ -325,7 +325,7 @@
   },
   {
     "level": 28,
-    "power": "257.5億",
+    "power": "284.2億",
     "troop": "騎",
     "dragonArmor": 3,
     "shards": 5,
@@ -337,7 +337,7 @@
   },
   {
     "level": 29,
-    "power": "296.87億",
+    "power": "327.65億",
     "troop": "槍",
     "dragonArmor": 3,
     "shards": 5,
@@ -349,7 +349,7 @@
   },
   {
     "level": 30,
-    "power": "324.63億",
+    "power": "356.94億",
     "troop": "弓",
     "dragonArmor": 3,
     "shards": 5,
@@ -361,7 +361,7 @@
   },
   {
     "level": 31,
-    "power": "354.2億",
+    "power": "389.44億",
     "troop": "盾",
     "dragonArmor": 3,
     "shards": 5,
@@ -373,7 +373,7 @@
   },
   {
     "level": 32,
-    "power": "374.26億",
+    "power": "410.21億",
     "troop": "騎",
     "dragonArmor": 3,
     "shards": 6,
@@ -385,7 +385,7 @@
   },
   {
     "level": 33,
-    "power": "403.1億",
+    "power": "441.7億",
     "troop": "槍",
     "dragonArmor": 3,
     "shards": 6,
@@ -397,7 +397,7 @@
   },
   {
     "level": 34,
-    "power": "443.9億",
+    "power": "485.72億",
     "troop": "弓",
     "dragonArmor": 3,
     "shards": 6,
@@ -409,7 +409,7 @@
   },
   {
     "level": 35,
-    "power": "492.56億",
+    "power": "538.65億",
     "troop": "盾",
     "dragonArmor": 4,
     "shards": 6,
@@ -421,7 +421,7 @@
   },
   {
     "level": 36,
-    "power": "539.48億",
+    "power": "589.15億",
     "troop": "騎",
     "dragonArmor": 4,
     "shards": 6,
@@ -433,7 +433,7 @@
   },
   {
     "level": 37,
-    "power": "593.4億",
+    "power": "647.93億",
     "troop": "槍",
     "dragonArmor": 4,
     "shards": 6,
@@ -445,7 +445,7 @@
   },
   {
     "level": 38,
-    "power": "653.19億",
+    "power": "713.22億",
     "troop": "弓",
     "dragonArmor": 4,
     "shards": 6,
@@ -457,7 +457,7 @@
   },
   {
     "level": 39,
-    "power": "705.03億",
+    "power": "769.12億",
     "troop": "盾",
     "dragonArmor": 4,
     "shards": 6,
@@ -469,7 +469,7 @@
   },
   {
     "level": 40,
-    "power": "770.06億",
+    "power": "840.07億",
     "troop": "騎",
     "dragonArmor": 4,
     "shards": 7,
@@ -481,7 +481,7 @@
   },
   {
     "level": 41,
-    "power": "828.21億",
+    "power": "902.16億",
     "troop": "槍",
     "dragonArmor": 4,
     "shards": 7,
@@ -493,7 +493,7 @@
   },
   {
     "level": 42,
-    "power": "875.12億",
+    "power": "953.26億",
     "troop": "弓",
     "dragonArmor": 4,
     "shards": 7,
@@ -505,7 +505,7 @@
   },
   {
     "level": 43,
-    "power": "916.31億",
+    "power": "997.12億",
     "troop": "盾",
     "dragonArmor": 4,
     "shards": 7,
@@ -517,7 +517,7 @@
   },
   {
     "level": 44,
-    "power": "962.77億",
+    "power": "1047.89億",
     "troop": "騎",
     "dragonArmor": 4,
     "shards": 7,

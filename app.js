@@ -8,6 +8,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const emptyState = document.getElementById('empty-state');
   const resetButton = document.getElementById('reset-button');
   const viewButtons = document.querySelectorAll('.view-button');
+  const dataSource = document.body.dataset.source || 'data.json';
 
   const rewardFields = [
     ['龍甲片', 'dragonArmor'],
@@ -92,7 +93,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   });
 
   try {
-    const response = await fetch('data.json');
+    const response = await fetch(dataSource);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     allData = await response.json();
     allData.sort((a, b) => a.level - b.level);
@@ -101,6 +102,6 @@ document.addEventListener('DOMContentLoaded', async () => {
     console.error('データの読み込みに失敗しました:', error);
     resultCount.textContent = 'データを読み込めませんでした';
     emptyState.hidden = false;
-    emptyState.textContent = 'data.jsonを読み込めません。4つのファイルを同じフォルダに置いてください。';
+    emptyState.textContent = `${dataSource}を読み込めません。すべてのファイルを同じフォルダに置いてください。`;
   }
 });

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#17130e">
-  <meta name="description" content="輸送部隊のレベル別戦力値・報酬一覧。兵種やレベルで検索できます。">
+  <meta name="theme-color" content="#2c3e50">
+  <meta name="description" content="輸送部隊のレベル別戦力値・報酬一覧（修正後）。兵種やレベルで検索できます。">
   <title>輸送部隊 レベル別報酬一覧</title>
 
   <!-- Google Analytics 4 -->
@@ -18,12 +18,15 @@
 
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-source="data.json">
   <main class="container">
     <header class="hero">
       <h1>輸送部隊 <span>レベル別報酬一覧</span></h1>
-      <p>レベルごとの戦力値と獲得報酬をチェック</p>
+      <p>レベルごとの戦力値と獲得報酬をチェック（修正後・最新データ）</p>
       <div class="hero-rule"><span></span></div>
+      <nav class="version-nav" aria-label="データバージョン切り替え">
+        <a href="before.html" class="version-link">修正前の戦力データを見る →</a>
+      </nav>
     </header>
 
     <section class="toolbar" aria-label="表示設定">
